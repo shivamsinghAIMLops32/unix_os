@@ -21,7 +21,7 @@ int main() {
   // golang cause bytes are uint8  = 8 bit or 1 byte in golang for normal words
   // not specials charcter
 
-  while ((bytes_read = _read(fd, buffer, sizeof(buffer))) > 0) {
+  while ((bytes_read = _read(fd, &buffer, sizeof(buffer))) > 0) {
     fwrite(buffer, 1, bytes_read, stdout);
   }
 
